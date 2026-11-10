@@ -1,0 +1,19 @@
+:root {
+  /* Night-blueprint chrome around a warm daylit city. */
+  --ink: #0f1322;
+  --ink-2: #161b2f;
+  --ink-3: #1f2640;
+  --line: #2b3354;
+  --paper: #efeadf;
+  --muted: #98a0ba;
+  --amber: #f2b84b;
+  --amber-ink: #2a1c00;
+  --danger: #ff8a7a;
+
+  --font-display: 'Bricolage Grotesque', 'Avenir Next', 'Segoe UI', system-ui, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, 'SF Mono', Menlo, Consolas, monospace;
+
+  --radius: 14px;
+  --glass: rgba(15, 19, 34, 0.84);
+  --focus: 0 0 0 3px rgba(242, 184, 75, 0.55);
+}
