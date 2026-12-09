@@ -1,7 +1,7 @@
 import type { UserCity } from '../types';
 
 /** Logins with a bundled snapshot in public/samples/. Filled in when snapshots are generated. */
-export const SAMPLE_LOGINS: readonly string[] = ['garrytan', 'poteto', 'yetone'];
+export const SAMPLE_LOGINS: readonly string[] = ['garrytan', 'poteto', 'mstan'];
 
 export function isSample(login: string): boolean {
   return SAMPLE_LOGINS.includes(login.toLowerCase());

@@ -11,7 +11,7 @@ pnpm dev          # http://localhost:5173
 ```
 
 Or open `/?user=torvalds`, which is also how you share a city. No quota to spare? Add
-`&sample=1` with `garrytan`, `poteto` or `yetone` to use a bundled snapshot.
+`&sample=1` with `garrytan`, `poteto` or `mstan` to use a bundled snapshot.
 
 | Query param | Effect |
 |---|---|

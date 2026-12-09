@@ -1,7 +1,7 @@
 /**
  * Regenerate the bundled sample cities in public/samples/.
  *
- *   pnpm snapshot garrytan poteto yetone
+ *   pnpm snapshot garrytan poteto mstan
  *
  * Set GITHUB_TOKEN to get exact commit counts for every repo; without it the
  * 60 requests/hour limit leaves most counts estimated (marked exact:false).

@@ -8,7 +8,7 @@ import { useAsync } from './useAsync';
 const SAMPLES = [
   { login: 'garrytan', label: 'garrytan', note: 'small town' },
   { login: 'poteto', label: 'poteto', note: 'a mid-size city' },
-  { login: 'yetone', label: 'yetone', note: 'capped at 150' },
+  { login: 'mstan', label: 'mstan', note: 'capped at 150' },
 ] as const;
 
 interface Props {
